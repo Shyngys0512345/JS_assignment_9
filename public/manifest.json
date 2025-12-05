@@ -1,0 +1,21 @@
+{
+  "name": "Rick and Morty Info App",
+  "short_name": "R&M Info",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00b5cc",
+  "description": "Browse and search characters from the Rick and Morty show.",
+  "icons": [
+    {
+      "src": "/icons/icon_1.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon_2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
